@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --color-brand-bg: #f8f9ff;
+  --color-brand-card: #ffffff;
+  --color-brand-border: #e2e8f0;
+  --color-brand-accent: #6c63ff;
+  
+  --color-brand-gold: #f59e0b;
+  --color-brand-orange: #ef4444;
+  --color-brand-teal: #14b8a6;
+  
+  --color-text-main: #1a1a2e;
+  --color-text-sub: #64748b;
+  
+  --shadow-card: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: var(--color-brand-bg);
+  color: var(--color-text-main);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Syne', sans-serif;
+}
+
+@layer utilities {
+  .smooth-hover {
+    transition: all 0.2s ease-in-out;
+  }
+}
+
+@keyframes floatingCoin {
+  0% { transform: translateY(0) scale(1); opacity: 1; text-shadow: 0 0 10px rgba(245, 158, 11, 0.5); }
+  100% { transform: translateY(-40px) scale(1.2); opacity: 0; }
+}
+
+.animate-floating-coin {
+  animation: floatingCoin 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
